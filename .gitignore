@@ -1,5 +1,4 @@
 
-# Playwright
 node_modules/
 /test-results/
 /playwright-report/
@@ -7,5 +6,5 @@ node_modules/
 /playwright/.cache/
 /playwright/.auth/
 
-# Other
+#Other
 Task1.feature
