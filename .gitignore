@@ -6,4 +6,5 @@ node_modules/
 /playwright/.cache/
 /playwright/.auth/
 
+#Other
 Task1.feature
